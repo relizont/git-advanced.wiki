@@ -8,6 +8,7 @@ This tutorial uses Git-flow branching model(strategy).
 ## Things to know:
 
 - [A successful Git branching model](http://nvie.com/posts/a-successful-git-branching-model/)
+- [Git flow (Leanpub)](https://leanpub.com/git-flow/read)
 - [Git flow cheatsheet](http://danielkummer.github.io/git-flow-cheatsheet/)
 - [A better git log](https://coderwall.com/p/euwpig/a-better-git-log)
 - [Chrome Markdown Viewer](https://chrome.google.com/webstore/detail/markdown-viewer/ckkdlimhmcjmikdlpkmbgfkaikojcbjk)
