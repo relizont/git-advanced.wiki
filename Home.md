@@ -32,22 +32,17 @@ try out the command in the terminal
  cd git-advanced
  git init
  touch timeline.md
- git add timeline.md && git commit -m "Initial commit"
+ git add . && git commit -m "Initial commit" 
+ vim timeline.md
+ git add . && git commit -m "19th century timeline added"  
 ```
 
+## Git flow
+git flow init
+git flow feature start twenty-century
+vim timeline.md
+git add . && git commit -m "20th century timeline added"
 
-
-pretty git log graphs
-
-some stackoverflow examples for git log commands
-with gitx
-edit cal.md
-
-``` ##Big Bang
-
-1 Jan: Big bang
-15 Mar: Milky Way Galaxy formed
-31 Aug: Sun formed
-16 Sep: Oldest rocks on Earth ```
-
-
+git flow feature start thirty-century
+vim timeline.md
+git add . && git commit -m "30th century timeline added"
