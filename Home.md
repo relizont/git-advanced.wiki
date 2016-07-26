@@ -95,9 +95,9 @@ git push origin develop
 
 Create hotfix branch from master using [semantic versioning](http://semver.org/)
 ```
-git flow hotfix start 0.1.0
-git flow hotfix publish 0.1.0
-git flow hotfix finish 0.1.0
+git flow hotfix start 0.1.1
+git flow hotfix publish 0.1.1
+git flow hotfix finish 0.1.1
 git push origin master
 git push origin develop
 ```
