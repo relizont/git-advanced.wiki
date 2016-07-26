@@ -12,7 +12,7 @@ This tutorial uses [Git-flow branching model](http://nvie.com/posts/a-successful
 - [Git flow Ebook](https://leanpub.com/git-flow/read)
 - [Git flow cheatsheet](http://danielkummer.github.io/git-flow-cheatsheet/)
 
-## Install Git flow
+## Install Git flow (updated fork)
 
 [https://github.com/petervanderdoes/gitflow-avh](https://github.com/petervanderdoes/gitflow-avh)
 
