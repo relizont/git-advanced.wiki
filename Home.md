@@ -20,9 +20,9 @@ This tutorial uses Git-flow branching model(strategy).
 
 ## Install git flow
 
-[https://github.com/nvie/gitflow](https://github.com/nvie/gitflow)
+[https://github.com/petervanderdoes/gitflow-avh](https://github.com/petervanderdoes/gitflow-avh)
 
-[https://github.com/nvie/gitflow/wiki/Installation](https://github.com/nvie/gitflow/wiki/Installation)
+[https://github.com/petervanderdoes/gitflow-avh/wiki/Installation](https://github.com/petervanderdoes/gitflow-avh/wiki/Installation)
 
 try out the command in the terminal
 `git flow version git flow`
