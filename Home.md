@@ -6,11 +6,44 @@ This tutorial uses Git-flow branching model(strategy).
 
 - [A successful Git branching model](http://nvie.com/posts/a-successful-git-branching-model/)
 - [A better git log](https://coderwall.com/p/euwpig/a-better-git-log)
+- [Chrome Markdown Viewer](https://chrome.google.com/webstore/detail/markdown-viewer/ckkdlimhmcjmikdlpkmbgfkaikojcbjk)
 
+**Pretty git log graphs**
 ```
-git config --global alias.lg "log --color --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit"
-git lg
-git lg -p
+ git config --global alias.lg "log --color --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit"
+ git lg
+ git lg -p
 ```
+
+## Install git flow
+
+[https://github.com/nvie/gitflow/wiki/Installation](https://github.com/nvie/gitflow/wiki/Installation)
+
+try out the command in the terminal
+`git flow version git flow`
+
+## Start a normal git repo
+```
+ mkdir git-advanced
+ cd git-advanced
+ git init
+ touch timeline.md
+ git add timeline.md && git commit -m "Initial commit"
+```
+
+
+
+pretty git log graphs
+
+some stackoverflow examples for git log commands
+with gitx
+edit cal.md
+
+``` ##Big Bang
+
+1 Jan: Big bang
+15 Mar: Milky Way Galaxy formed
+31 Aug: Sun formed
+16 Sep: Oldest rocks on Earth ```
 
 
