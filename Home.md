@@ -29,8 +29,8 @@ This tutorial uses Git-flow branching model(strategy).
 try out the command in the terminal
 `git flow version git flow`
 
-## Start a normal git repo
-```
+## Start a normal git repo initialization
+``` 
  mkdir git-advanced
  cd git-advanced
  git init
@@ -40,30 +40,33 @@ try out the command in the terminal
  git add . && git commit -m "19th century timeline added"  
 ```
 
-## Git flow
-```
-git flow init
-git flow feature start twenty-century
-vim timeline.md
-git add . && git commit -m "20th century timeline added"
-
-git flow feature start thirty-century
-vim timeline.md
-git add . && git commit -m "30th century timeline added"
-```
-
-Finish feature branch
-```
-git flow feature finish thirty-century
-```
-
 Push an existing repository from the command line
 ```
 git remote add origin git@github.com:relizont/git-advanced.git
 git push -u origin master
 ```
 
-Start new feature branch
+## Git flow Initialization
+```
+git flow init
+git flow feature start twenty-century
+vim timeline.md
+git add . && git commit -m "20th century timeline added"
+```
+
+Create new feature branch `thirty-century` from `develop` branch
+```
+git flow feature start thirty-century
+vim timeline.md
+git add . && git commit -m "30th century timeline added"
+```
+
+Finish feature branch `thirty-century`
+```
+git flow feature finish thirty-century
+```
+
+Create new feature branch `forty-century` from `develop` branch
 ```
 git flow feature start forty-century
 vim timeline.md
@@ -72,11 +75,29 @@ git flow feature publish forty-century
 git flow feature finish forty-century
 ```
 
-Update feature branch `forty-century`
+Getting a published feature `forty-century`
 ```
 git flow feature pull origin forty-century
 vim timeline.md
 git add . && git commit -m "finish timeline details for forty century"
 git push
 git flow feature finish forty-century
+```
+
+Create release branch from develop using [semantic versioning](http://semver.org/)
+```
+git flow release start 0.1.0
+git flow release publish 0.1.0
+git flow release finish 0.1.0
+git push origin master
+git push origin develop
+```
+
+Create hotfix branch from master using [semantic versioning](http://semver.org/)
+```
+git flow hotfix start 0.1.0
+git flow hotfix publish 0.1.0
+git flow hotfix finish 0.1.0
+git push origin master
+git push origin develop
 ```
