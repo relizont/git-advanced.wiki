@@ -2,16 +2,16 @@
 This tutorial uses Git-flow branching model(strategy).
 
 ## Source
-[http://video.build-podcast.com/059-git-flow.mp4][http://video.build-podcast.com/059-git-flow.mp4]
-[The Computer Revolution Timeline](https://en.wikibooks.org/wiki/The_Computer_Revolution/Timeline)
+- [Download Video](http://video.build-podcast.com/059-git-flow.mp4)
+- [The Computer Revolution Timeline](https://en.wikibooks.org/wiki/The_Computer_Revolution/Timeline)
 
-## Git Flow Information
+## Git flow Information
 
 - [A successful Git branching model](http://nvie.com/posts/a-successful-git-branching-model/)
 - [Git flow Ebook](https://leanpub.com/git-flow/read)
 - [Git flow cheatsheet](http://danielkummer.github.io/git-flow-cheatsheet/)
 
-## Install git flow
+## Install Git flow
 
 [https://github.com/petervanderdoes/gitflow-avh](https://github.com/petervanderdoes/gitflow-avh)
 
@@ -20,7 +20,7 @@ This tutorial uses Git-flow branching model(strategy).
 try out the command in the terminal
 `git flow version git flow`
 
-## Start a normal git repo initialization
+## Start a normal Git Repository initialization
 ``` 
  mkdir git-advanced
  cd git-advanced
