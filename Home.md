@@ -46,7 +46,7 @@ git remote add origin git@github.com:relizont/git-advanced.git
 git push -u origin master
 ```
 
-## Git flow Initialization
+## Git flow
 ```
 git flow init
 git flow feature start twenty-century
