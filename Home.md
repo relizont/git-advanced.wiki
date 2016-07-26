@@ -94,9 +94,9 @@ git push origin develop
 ```
 
 ## More Resources on Git Flow
-[Comparing Workflows](https://www.atlassian.com/git/tutorials/comparing-workflows/#!workflow-gitflow)
-[Pros and Cons](http://stackoverflow.com/questions/18188492/what-are-the-pros-and-cons-of-git-flow-vs-github-flow)
-[Source Tree and Git flow](https://blog.sourcetreeapp.com/2012/08/01/smart-branching-with-sourcetree-and-git-flow/)
+- [Comparing Workflows](https://www.atlassian.com/git/tutorials/comparing-workflows/#!workflow-gitflow)
+- [Pros and Cons](http://stackoverflow.com/questions/18188492/what-are-the-pros-and-cons-of-git-flow-vs-github-flow)
+- [Source Tree and Git flow](https://blog.sourcetreeapp.com/2012/08/01/smart-branching-with-sourcetree-and-git-flow/)
 
 ## Extras
 - [A better git log](https://coderwall.com/p/euwpig/a-better-git-log)
