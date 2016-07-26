@@ -2,23 +2,14 @@
 This tutorial uses Git-flow branching model(strategy).
 
 ## Source
-
+[http://video.build-podcast.com/059-git-flow.mp4][http://video.build-podcast.com/059-git-flow.mp4]
 [The Computer Revolution Timeline](https://en.wikibooks.org/wiki/The_Computer_Revolution/Timeline)
 
-## Things to know:
+## Git Flow Information
 
 - [A successful Git branching model](http://nvie.com/posts/a-successful-git-branching-model/)
-- [Git flow (Leanpub)](https://leanpub.com/git-flow/read)
+- [Git flow Ebook](https://leanpub.com/git-flow/read)
 - [Git flow cheatsheet](http://danielkummer.github.io/git-flow-cheatsheet/)
-- [A better git log](https://coderwall.com/p/euwpig/a-better-git-log)
-- [Chrome Markdown Viewer](https://chrome.google.com/webstore/detail/markdown-viewer/ckkdlimhmcjmikdlpkmbgfkaikojcbjk)
-
-**Pretty git log graphs**
-```
- git config --global alias.lg "log --color --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit"
- git lg
- git lg -p
-```
 
 ## Install git flow
 
@@ -101,3 +92,12 @@ git flow hotfix finish 0.1.1
 git push origin master
 git push origin develop
 ```
+
+## More Resources on Git Flow
+[Comparing Workflows](https://www.atlassian.com/git/tutorials/comparing-workflows/#!workflow-gitflow)
+[Pros and Cons](http://stackoverflow.com/questions/18188492/what-are-the-pros-and-cons-of-git-flow-vs-github-flow)
+[Source Tree and Git flow](https://blog.sourcetreeapp.com/2012/08/01/smart-branching-with-sourcetree-and-git-flow/)
+
+## Extras
+- [A better git log](https://coderwall.com/p/euwpig/a-better-git-log)
+- [Chrome Markdown Viewer](https://chrome.google.com/webstore/detail/markdown-viewer/ckkdlimhmcjmikdlpkmbgfkaikojcbjk)
