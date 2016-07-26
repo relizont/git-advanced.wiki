@@ -1,5 +1,5 @@
 # Welcome to the git-advanced wiki!
-This tutorial uses Git-flow branching model(strategy).
+This tutorial uses [Git-flow branching model](http://nvie.com/posts/a-successful-git-branching-model/).
 
 ## Source
 - [Download Video](http://video.build-podcast.com/059-git-flow.mp4)
