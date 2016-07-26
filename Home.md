@@ -38,6 +38,7 @@ try out the command in the terminal
 ```
 
 ## Git flow
+```
 git flow init
 git flow feature start twenty-century
 vim timeline.md
@@ -46,3 +47,4 @@ git add . && git commit -m "20th century timeline added"
 git flow feature start thirty-century
 vim timeline.md
 git add . && git commit -m "30th century timeline added"
+```
