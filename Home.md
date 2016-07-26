@@ -1,4 +1,4 @@
-# Welcome to the git-advanced wiki!
+# Welcome to the Git Advanced wiki!
 This tutorial uses [Git-flow branching model](http://nvie.com/posts/a-successful-git-branching-model/).
 
 ## Source
