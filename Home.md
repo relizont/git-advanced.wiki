@@ -67,4 +67,17 @@ Start new feature branch
 git flow feature start forty-century
 vim timeline.md
 git add . && git commit -m "40th century timeline addded"
+git flow feature publish forty-century
+git flow feature finish forty-century
 ```
+
+Update feature branch `forty-century`
+```
+git flow feature pull origin forty-century
+vim timeline.md
+git add . && git commit -m "finish timeline details for forty century"
+git push
+git flow feature finish forty-century
+
+
+
