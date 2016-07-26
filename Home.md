@@ -1,10 +1,9 @@
-Welcome to the git-advanced wiki!
+# Welcome to the git-advanced wiki!
+This tutorial uses Git-flow branching model(strategy).
 
-Source
+## Source
 
 [The Computer Revolution Timeline](https://en.wikibooks.org/wiki/The_Computer_Revolution/Timeline)
-
-This tutorial uses Git-flow branching model(strategy).
 
 ## Things to know:
 
