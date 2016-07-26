@@ -47,4 +47,10 @@ git add . && git commit -m "20th century timeline added"
 git flow feature start thirty-century
 vim timeline.md
 git add . && git commit -m "30th century timeline added"
+
+git flow feature finish thirty-century
+
+git flow feature start forty-century
+vim timeline.md
+git add . && git commit -m "40th century timeline addded"
 ```
