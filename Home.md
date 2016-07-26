@@ -78,6 +78,4 @@ vim timeline.md
 git add . && git commit -m "finish timeline details for forty century"
 git push
 git flow feature finish forty-century
-
-
-
+```
