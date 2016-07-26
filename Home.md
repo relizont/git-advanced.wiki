@@ -3,6 +3,7 @@ This tutorial uses [Git-flow branching model](http://nvie.com/posts/a-successful
 
 ## Source
 - [Download Video](http://video.build-podcast.com/059-git-flow.mp4)
+- Sample code: [Github](https://github.com/relizont/git-advanced)
 - [The Computer Revolution Timeline](https://en.wikibooks.org/wiki/The_Computer_Revolution/Timeline)
 
 ## Git flow Information
