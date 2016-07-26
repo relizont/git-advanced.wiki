@@ -47,9 +47,21 @@ git add . && git commit -m "20th century timeline added"
 git flow feature start thirty-century
 vim timeline.md
 git add . && git commit -m "30th century timeline added"
+```
 
+Finish feature branch
+```
 git flow feature finish thirty-century
+```
 
+Push an existing repository from the command line
+```
+git remote add origin git@github.com:relizont/git-advanced.git
+git push -u origin master
+```
+
+Start new feature branch
+```
 git flow feature start forty-century
 vim timeline.md
 git add . && git commit -m "40th century timeline addded"
