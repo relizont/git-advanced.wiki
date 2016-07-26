@@ -83,6 +83,7 @@ git flow release publish 0.1.0
 git flow release finish 0.1.0
 git push origin master
 git push origin develop
+git push --tags
 ```
 
 Create hotfix branch from master using [semantic versioning](http://semver.org/)
@@ -92,6 +93,7 @@ git flow hotfix publish 0.1.1
 git flow hotfix finish 0.1.1
 git push origin master
 git push origin develop
+git push --tags
 ```
 
 ## More Resources on Git Flow
