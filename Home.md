@@ -20,7 +20,7 @@ This tutorial uses Git-flow branching model(strategy).
 ```
 
 ## Install git flow
-
+[https://github.com/nvie/gitflow](https://github.com/nvie/gitflow)
 [https://github.com/nvie/gitflow/wiki/Installation](https://github.com/nvie/gitflow/wiki/Installation)
 
 try out the command in the terminal
