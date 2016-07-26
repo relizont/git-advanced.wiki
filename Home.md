@@ -98,6 +98,7 @@ git push --tags
 
 ## More Resources on Git Flow
 - [Comparing Workflows](https://www.atlassian.com/git/tutorials/comparing-workflows/#!workflow-gitflow)
+- [GitLab Flow](https://about.gitlab.com/2014/09/29/gitlab-flow/)
 - [Pros and Cons](http://stackoverflow.com/questions/18188492/what-are-the-pros-and-cons-of-git-flow-vs-github-flow)
 - [Source Tree and Git flow](https://blog.sourcetreeapp.com/2012/08/01/smart-branching-with-sourcetree-and-git-flow/)
 
