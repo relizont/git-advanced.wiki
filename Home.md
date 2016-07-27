@@ -1,5 +1,10 @@
 # Welcome to the Git Advanced wiki!
+
+![four git stages](https://about.gitlab.com/images/git_flow/four_stages.png)
+
 This tutorial uses [Git-flow branching model](http://nvie.com/posts/a-successful-git-branching-model/).
+
+![gitflow](https://about.gitlab.com/images/git_flow/gitdashflow.png)
 
 ## Source
 - [Download Video](http://video.build-podcast.com/059-git-flow.mp4)
