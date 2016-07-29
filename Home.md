@@ -106,6 +106,7 @@ git push --tags
 - [GitLab Flow](https://about.gitlab.com/2014/09/29/gitlab-flow/)
 - [Pros and Cons](http://stackoverflow.com/questions/18188492/what-are-the-pros-and-cons-of-git-flow-vs-github-flow)
 - [Source Tree and Git flow](https://blog.sourcetreeapp.com/2012/08/01/smart-branching-with-sourcetree-and-git-flow/)
+- [SmartGit Flow](https://www.syntevo.com/doc/display/SG/Git-Flow)
 
 ## Extras
 - [A better git log](https://coderwall.com/p/euwpig/a-better-git-log)
